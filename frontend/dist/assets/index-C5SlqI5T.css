@@ -1,0 +1,1 @@
+body{margin:0;min-width:320px}.sos-button{animation:sosPulse 2s infinite ease-in-out}@keyframes sosPulse{0%,to{transform:scale(.96);box-shadow:0 0 #e11d4873}50%{transform:scale(1.04);box-shadow:0 0 0 14px #e11d4800}}

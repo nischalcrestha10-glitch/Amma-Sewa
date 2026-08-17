@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+.sos-button {
+  animation: sosPulse 2s infinite ease-in-out;
+}
+
+@keyframes sosPulse {
+  0%, 100% {
+    transform: scale(0.96);
+    box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.45);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 14px rgba(225, 29, 72, 0);
+  }
+}
